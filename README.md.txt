@@ -16,6 +16,23 @@ The Online Grocery Web Application was developed as a web-based shopping platfor
 
 ## Key Features
 
+## Screenshots
+
+### Homepage
+![Homepage](Screenshots/homepage.png)
+
+### Login Page
+![Login Page](Screenshots/login.png)
+
+### Registration Page
+![Registration Page](Screenshots/registration.png)
+
+### Checkout Page
+![Checkout Page](Screenshots/checkout.png)
+
+### Admin Sales Report
+![Admin Sales Report](Screenshots/admin-sales-report.png)
+
 ### Customer Features
 - User Registration
 - User Login
