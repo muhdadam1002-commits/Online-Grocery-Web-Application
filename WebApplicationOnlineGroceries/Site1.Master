@@ -1,0 +1,44 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="WebApplicationOnlineGroceries.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Online Groceries Shop</title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link href="StyleSheet/StyleSheet1.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="banner-container">
+            <img src="<%= ResolveUrl("~/Images/banner.jpg") %>" class="banner" />
+        </div>
+
+        <div class="header">
+            <asp:HyperLink ID="lnkShop" runat="server" NavigateUrl="WebFormShop.aspx">Shop</asp:HyperLink>
+            &nbsp; &nbsp
+
+            <asp:HyperLink ID="lnkLogin" runat="server" NavigateUrl="Login.aspx">Login</asp:HyperLink>
+            &nbsp; &nbsp
+
+            <asp:HyperLink ID="lnkRegister" runat="server" NavigateUrl="Register.aspx">Register</asp:HyperLink>
+            &nbsp; &nbsp
+
+            <asp:LinkButton ID="lnkLogout" runat="server" Text="Logout" OnClick="lnkLogout_Click" Visible="false" />
+            &nbsp; |&nbsp
+
+            <asp:Label ID="lblWelcome" runat="server" ForeColor="White" Style="margin-left:15px;" />
+        </div>
+
+        <div class="main-content">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <footer>
+            &copy; 2026 Online Groceries Shop - Freshness Delivered
+        </footer>
+    </form>
+</body>
+</html>

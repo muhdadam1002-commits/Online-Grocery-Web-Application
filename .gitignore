@@ -269,6 +269,15 @@ ServiceFabricBackup/
 *.ldf
 *.ndf
 
+# SQL Server files
+*.mdf
+*.ldf
+*.ndf
+
+# Include Online Grocery demo database
+!WebApplicationOnlineGroceries/App_Data/OnlineShopDb.mdf
+!WebApplicationOnlineGroceries/App_Data/OnlineShopDb_log.ldf
+
 # Business Intelligence projects
 *.rdl.data
 *.bim.layout
